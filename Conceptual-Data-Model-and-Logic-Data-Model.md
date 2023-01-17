@@ -1,8 +1,8 @@
 The objective of the _Conceptual Data Model_ is to visualize and understand the entities association before building the data base.
-It is a data representation, easy to understand and easy to describe the entity system information.
+It is a data representation, easy to understand and easy to describe the entity system information. NO CODE - NATURAL LANGUAGE - FUTUR CODE
 
 * Entity: object modelisation
-* Relation: modeling an association between two or more entities
+* Association: modeling an association between two or more entities
 * Cardinality: modeling of minimum and maximum participations of an entity in a relationship
 * Properties: modeling descriptive information attached to an entity
 * Identifier: modeling of the properties contributing to the unique determination of an occurrence of an entity.
