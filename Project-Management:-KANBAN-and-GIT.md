@@ -22,7 +22,7 @@ Kanban boards are the most common means of visualizing a Kanban system. Common t
 ![image](https://user-images.githubusercontent.com/88188227/209705681-1218b891-e751-4903-8b31-b9bf40fec439.png)
 
 
-## Management tools
+## Management tools: Git and GitHub
 _Git_ is a decentralized version control system. I used it on my project to keep an up-to-date version of my project, to test and implement the assigned functionalities.
 
 _GitHub_
@@ -31,3 +31,11 @@ I have been using GitHub as a project management tool for the following reasons:
 * It is a platform where I can store our shared remote repository.
 * I use the projects section, where we can create boards. Those boards help me manage my tasks and keep track of what I am currently working on.
 * I use the wiki section to create and manage the documentation about my project.
+
+![image](https://user-images.githubusercontent.com/88188227/214693774-a43752e4-120e-4d70-81b1-516a94b486a7.png)
+
+## Branch Main / Develop
+![image](https://user-images.githubusercontent.com/88188227/214693970-5c9b4f68-3cf5-4ef5-85ba-041ecd9c99dc.png)
+
+## GitHub
+![image](https://user-images.githubusercontent.com/88188227/214695043-0c16d9c7-2ac5-4853-b30d-d222caf372e4.png)
