@@ -16,4 +16,4 @@ This transformation means:
 4. there are "stangers keys" which are initially an ID of my MCD and help to connect the tables and garanty the data consistency.
 
 
-![image](https://user-images.githubusercontent.com/88188227/202565492-f4ad2a20-827b-4e57-a38f-f4e715003a75.png)
+![image](https://user-images.githubusercontent.com/88188227/217646809-b430725d-ded6-4a68-9e60-b2b80d1a8c63.png)
